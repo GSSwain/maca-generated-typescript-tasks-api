@@ -1,0 +1,503 @@
+[
+  {
+    "task_id": "6ce33d062f5e",
+    "task_name": "build-a-typescript-expr-c7b6d0",
+    "task_description": "Build a TypeScript Express Tasks & Projects REST API with Node.js (using TypeScript, Express, Zod validation, in-memory repository, and Vitest + Supertest automated tests). Support CRUD endpoints for /api/projects and /api/projects/:projectId/tasks, a /health endpoint, structured error handling (400/404), npm scripts (build, test, start), and comprehensive unit and HTTP integration tests.",
+    "repo_path": "/Users/gsswain/ai-code/code/scratch/maca-generated-typescript-tasks-api",
+    "complexity": "COMPLEX",
+    "model_override": "local",
+    "bootstrap_config": {
+      "framework": "Express",
+      "language": "TypeScript",
+      "runtime": "Node.js",
+      "validation_library": "Zod",
+      "testing_framework": "Vitest",
+      "integration_testing_library": "Supertest",
+      "repository_pattern": "in-memory",
+      "node_version": "26.15.1",
+      "package_manager": "npm",
+      "build_tool": "tsc"
+    },
+    "status": "completed",
+    "stage": "completed",
+    "plan_file": ".maca/build-a-typescript-expr-c7b6d0/plan.md",
+    "spec_file": ".maca/build-a-typescript-expr-c7b6d0/spec.md",
+    "generated_files": [
+      ".gitignore",
+      "package.json",
+      "src/app.ts",
+      "src/controllers/ProjectController.ts",
+      "src/controllers/TaskController.ts",
+      "src/errors/index.ts",
+      "src/index.ts",
+      "src/middleware/errorHandler.ts",
+      "src/middleware/validate.ts",
+      "src/repositories/InMemoryRepository.ts",
+      "src/repositories/ProjectRepository.ts",
+      "src/routes/healthRoutes.ts",
+      "src/routes/index.ts",
+      "src/routes/projectRoutes.ts",
+      "src/routes/taskRoutes.ts",
+      "src/schemas/index.ts",
+      "src/server.ts",
+      "src/types/index.ts",
+      "src/utils/params.ts",
+      "tests/helpers/mockResponse.ts",
+      "tests/integration/api.test.ts",
+      "tests/unit/errorHandler.test.ts",
+      "tests/unit/projectController.test.ts",
+      "tests/unit/repository.test.ts",
+      "tests/unit/server.test.ts",
+      "tests/unit/taskController.test.ts",
+      "tests/unit/validate.test.ts",
+      "tsconfig.json",
+      "tsconfig.test.json",
+      "vitest.config.ts"
+    ],
+    "created_at": "2026-12-19T19:28:31Z",
+    "updated_at": "2026-12-21T00:24:14Z",
+    "updated_at_ts": 1797812654.0711129,
+    "tech_context": {
+      "is_greenfield": true,
+      "language": "TypeScript",
+      "language_version": "26.15.1",
+      "framework": "Express",
+      "framework_version": "",
+      "build_tool": "tsc",
+      "build_tool_version": "",
+      "build_wrapper": "",
+      "package_manager": "npm",
+      "bundler": "",
+      "test_framework": "",
+      "required_build_files": [
+        "package.json",
+        ".gitignore",
+        "tsconfig.json"
+      ],
+      "build_commands": [
+        "npm install",
+        "npm run build",
+        "npm run test"
+      ],
+      "build_requirements": [
+        "Generate a complete root `package.json` with `scripts` (`dev`, `build`, `test`, `lint`), `engines`, `packageManager` (for Corepack/`npm` reproducibility), and exact resolved dependencies.",
+        "Include strict `tsconfig.json` and typed framework config.",
+        "Ensure `npm install`, `npm run build`, and `npm run test` execute cleanly from the project root."
+      ],
+      "versions": {
+        "express": {
+          "version": "5.3.0"
+        },
+        "typescript": {
+          "version": "26.15.1"
+        },
+        "nodejs": {
+          "version": "26.15.1",
+          "lts_version": "26.15.1",
+          "release_date": "2026-12-17"
+        },
+        "zod": {
+          "version": "7.0.22"
+        },
+        "vitest": {
+          "version": "5.1.2"
+        },
+        "supertest": {
+          "version": "7.3.2"
+        }
+      },
+      "bootstrap_config": {
+        "framework": "Express",
+        "language": "TypeScript",
+        "runtime": "Node.js",
+        "validation_library": "Zod",
+        "testing_framework": "Vitest",
+        "integration_testing_library": "Supertest",
+        "repository_pattern": "in-memory",
+        "node_version": "26.15.1",
+        "package_manager": "npm",
+        "build_tool": "tsc"
+      },
+      "official_sources": [
+        {
+          "title": "Express Official Docs (npm registry)",
+          "url": "https://registry.npmjs.org/express/latest",
+          "domain": "registry.npmjs.org",
+          "version": "5.3.0",
+          "release_date": ""
+        },
+        {
+          "title": "Express Official Docs",
+          "url": "https://expressjs.com/",
+          "domain": "expressjs.com",
+          "version": "5.3.0"
+        },
+        {
+          "title": "TypeScript Official Docs (npm registry)",
+          "url": "https://registry.npmjs.org/typescript/latest",
+          "domain": "registry.npmjs.org",
+          "version": "7.1.2",
+          "release_date": ""
+        },
+        {
+          "title": "TypeScript Official Docs",
+          "url": "https://www.typescriptlang.org/docs/",
+          "domain": "www.typescriptlang.org",
+          "version": "7.1.2"
+        },
+        {
+          "title": "Node.js Official Docs (nodejs registry)",
+          "url": "https://nodejs.org/dist/index.json",
+          "domain": "nodejs.org",
+          "version": "26.15.1",
+          "release_date": "2026-12-17"
+        },
+        {
+          "title": "Node.js Official Docs",
+          "url": "https://nodejs.org/en/docs",
+          "domain": "nodejs.org",
+          "version": "26.15.1",
+          "release_date": "2026-12-17"
+        },
+        {
+          "title": "Zod (npm registry)",
+          "url": "https://registry.npmjs.org/@hookform/resolvers/latest",
+          "domain": "registry.npmjs.org",
+          "version": "7.0.22",
+          "release_date": ""
+        },
+        {
+          "title": "Vitest (npm registry)",
+          "url": "https://registry.npmjs.org/vitest/latest",
+          "domain": "registry.npmjs.org",
+          "version": "5.1.2",
+          "release_date": ""
+        },
+        {
+          "title": "Supertest (npm registry)",
+          "url": "https://registry.npmjs.org/supertest/latest",
+          "domain": "registry.npmjs.org",
+          "version": "7.3.2",
+          "release_date": ""
+        },
+        {
+          "title": "Supertest",
+          "url": "https://github.com/ladjs/supertest",
+          "domain": "github.com",
+          "version": "7.3.2"
+        }
+      ],
+      "knowledge_refreshed": [
+        "express",
+        "typescript",
+        "nodejs",
+        "zod",
+        "vitest",
+        "supertest"
+      ],
+      "compatibility": {
+        "compatible": false,
+        "checked_via": "web_research",
+        "compatible_build_tool_version": "",
+        "issues": [
+          "The provided version for 'typescript' (26.15.1) is invalid; TypeScript versioning follows a different semantic pattern (e.g., 5.x.x) and does not match the Node.js versioning provided.",
+          "The provided version for 'nodejs' (26.15.1) is invalid/future-dated relative to current stable releases and the provided metadata suggests a release date of 2026-12-17, which is outside the verifiable stable range for current production environments."
+        ],
+        "recommended_adjustments": {
+          "typescript": "5.x.x",
+          "node_version": "20.x.x or 22.x.x (LTS)"
+        },
+        "notes": [
+          "TypeScript versioning is independent of Node.js versioning; 26.15.1 is not a valid TypeScript version.",
+          "Express 5.x is compatible with TypeScript and Zod.",
+          "Vitest and Supertest are compatible with the selected stack once valid runtime and compiler versions are established."
+        ]
+      }
+    },
+    "brownfield_localization": null,
+    "model_coverage": {
+      "model_id": "gemma4:26b-a4b-it-q8_0",
+      "model_knowledge_cutoff": "2026-12-02",
+      "needs_examples": true,
+      "post_cutoff_technologies": [
+        "nodejs 26.15.1"
+      ],
+      "uncertain_technologies": [
+        "express 5.3.0",
+        "supertest 7.3.2",
+        "typescript 26.15.1",
+        "vitest 5.1.2",
+        "zod 7.0.22"
+      ],
+      "covered_technologies": [],
+      "reason": "Model 'gemma4:26b-a4b-it-q8_0' (cutoff: 2026-12-02) predates target tech release(s): nodejs 26.15.1. Injecting official version-specific examples.",
+      "examples_injected": true
+    },
+    "version_examples": {
+      "plan": "[Node.js 26.15.1] Node.js v26.15.1 environment. Requires ESM (ECMAScript Modules) as the primary module system. Leverages built-in 'node:test' runner and 'node:assert' for zero-dependency testing. Supports native SQLite via 'node:sqlite'. Strict adherence to 'packageManager' field for Corepack-driven reproducibility.\n[Express 5.3.0] Express 5.x implementation using TypeScript. Key changes from 4.x: Promise support in middleware/routing (no more manual next(err) for rejected promises), path-to-regexp v8 (breaking changes in pattern syntax), and removal of deprecated methods like res.sendfile (use res.sendFile). Requirements: Node.js >= 18, strict type safety, and async error handling.\n[supertest 7.3.2] Supertest 7.3.2 is a BDD/TDD HTTP assertion library built on top of SuperAgent. It requires Node.js >= 14.18.0. Key dependencies include superagent ^10.4.1, methods ^1.1.2, and cookie-signature ^1.2.2. It is designed to test HTTP servers by providing a high-level abstraction for making requests and asserting responses.\n[TypeScript 26.15.1] ```json\n{\n  \"spec\": \"Targeting TypeScript 5.x (Note: Version 26.15.1 does not exist in the official registry; current major is 5.x). Requirements: Strict type checking (noImplicitAny, strictNullChecks), ESNext module resolution, and NodeNext module settings. Use 'moduleResolution: \"nodenext\"' to support modern ESM/CJS interoperability.\",\n  \"code\": \"import { type User, getUser } from './api';\\n\\ninterface User {\\n  id: string;\\n  name: string;\\n}\\n\\nexport async function processUser(id: string): Promise<string> {\\n  const user: User = await getUser(id);\\n  return `User: ${user.name}`;\\n}\\n// Note: Use 'import type' for type-only imports to optimize transpilation.\",\n  \"tests\": \"import { assert } from 'node:assert';\\nimport { processUser } from './index.js';\\n\\nasync function runTests() {\\n  const result = await processUser('123');\\n  assert.strictEqual(result, 'User: Test');\\n  console.log('Tests passed');\\n}\\nrunTests().catch(err => {\\n  console.error(err);\\n  process.exit(1);\\n});\",\n  \"review\": \"Check for: 1. Use of 'any' instead of 'unknown'. 2. Missing 'await' in async functions. 3. Incorrect module resolution (ensure .js extensions in imports for ESM). 4. Ensure 'tsconfig.json' has 'strict: true'. 5. Verify that 'package.json' defines 'type': 'module' if using ESM.\",\n  \"build\": \"package.json:\\n{\\n  \\\"name\\\": \\\"ts-project\\\",\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"engines\\\": { \\\"node\\\": \\\">=20.0.0\\\" },\\n  \\\"packageManager\\\": \\\"npm@10.8.2\\\",\\n  \\\"scripts\\\": {\\n    \\\"dev\\\": \\\"tsc --watch\\\",\\n    \\\"build\\\": \\\"tsc\\\",\\n    \\\"test\\\": \\\"node tests/run.js\\\",\\n    \\\"lint\\\": \\\"tsc --noEmit\\\"",
+      "spec": "[Node.js 26.15.1] Node.js v26.15.1 environment. Requires ESM (ECMAScript Modules) as the primary module system. Leverages built-in 'node:test' runner and 'node:assert' for zero-dependency testing. Supports native SQLite via 'node:sqlite'. Strict adherence to 'packageManager' field for Corepack-driven reproducibility.\n[Express 5.3.0] Express 5.x implementation using TypeScript. Key changes from 4.x: Promise support in middleware/routing (no more manual next(err) for rejected promises), path-to-regexp v8 (breaking changes in pattern syntax), and removal of deprecated methods like res.sendfile (use res.sendFile). Requirements: Node.js >= 18, strict type safety, and async error handling.\n[supertest 7.3.2] Supertest 7.3.2 is a BDD/TDD HTTP assertion library built on top of SuperAgent. It requires Node.js >= 14.18.0. Key dependencies include superagent ^10.4.1, methods ^1.1.2, and cookie-signature ^1.2.2. It is designed to test HTTP servers by providing a high-level abstraction for making requests and asserting responses.\n[TypeScript 26.15.1] ```json\n{\n  \"spec\": \"Targeting TypeScript 5.x (Note: Version 26.15.1 does not exist in the official registry; current major is 5.x). Requirements: Strict type checking (noImplicitAny, strictNullChecks), ESNext module resolution, and NodeNext module settings. Use 'moduleResolution: \"nodenext\"' to support modern ESM/CJS interoperability.\",\n  \"code\": \"import { type User, getUser } from './api';\\n\\ninterface User {\\n  id: string;\\n  name: string;\\n}\\n\\nexport async function processUser(id: string): Promise<string> {\\n  const user: User = await getUser(id);\\n  return `User: ${user.name}`;\\n}\\n// Note: Use 'import type' for type-only imports to optimize transpilation.\",\n  \"tests\": \"import { assert } from 'node:assert';\\nimport { processUser } from './index.js';\\n\\nasync function runTests() {\\n  const result = await processUser('123');\\n  assert.strictEqual(result, 'User: Test');\\n  console.log('Tests passed');\\n}\\nrunTests().catch(err => {\\n  console.error(err);\\n  process.exit(1);\\n});\",\n  \"review\": \"Check for: 1. Use of 'any' instead of 'unknown'. 2. Missing 'await' in async functions. 3. Incorrect module resolution (ensure .js extensions in imports for ESM). 4. Ensure 'tsconfig.json' has 'strict: true'. 5. Verify that 'package.json' defines 'type': 'module' if using ESM.\",\n  \"build\": \"package.json:\\n{\\n  \\\"name\\\": \\\"ts-project\\\",\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"engines\\\": { \\\"node\\\": \\\">=20.0.0\\\" },\\n  \\\"packageManager\\\": \\\"npm@10.8.2\\\",\\n  \\\"scripts\\\": {\\n    \\\"dev\\\": \\\"tsc --watch\\\",\\n    \\\"build\\\": \\\"tsc\\\",\\n    \\\"test\\\": \\\"node tests/run.js\\\",\\n    \\\"lint\\\": \\\"tsc --noEmit\\\"",
+      "code": "[Node.js 26.15.1] import { readFile } from 'node:fs/promises';\nimport { sqlite } from 'node:sqlite';\n\nexport async function fetchData() {\n  const db = new sqlite(':memory:');\n  db.exec('CREATE TABLE users (id INTEGER, name TEXT)');\n  db.exec('INSERT INTO users VALUES (1, \"NodeUser\")');\n  const user = db.prepare('SELECT name FROM users WHERE id = ?').get(1);\n  return user.name;\n}\n\nconst data = await readFile('./config.json', 'utf-8');\n[Express 5.3.0] import express, { Request, Response, NextFunction } from 'express';\nconst app = express();\napp.use(express.json());\n\napp.get('/user/:id', async (req: Request, res: Response) => {\n  const user = await fetchUser(req.params.id); // Errors automatically caught by Express 5\n  res.json(user);\n});\n\napp.listen(3000);\n[supertest 7.3.2] const request = require('supertest');\nconst express = require('express');\n\nconst app = express();\napp.get('/user', (req, res) => res.status(200).json({ name: 'John' }));\n\n// Usage pattern\nrequest(app)\n  .get('/user')\n  .expect('Content-Type', /json/)\n  .expect(200)\n  .end((err, res) => {\n    if (err) throw err;\n  });\n[TypeScript 26.15.1] ```json\n{\n  \"spec\": \"Targeting TypeScript 5.x (Note: Version 26.15.1 does not exist in the official registry; current major is 5.x). Requirements: Strict type checking (noImplicitAny, strictNullChecks), ESNext module resolution, and NodeNext module settings. Use 'moduleResolution: \"nodenext\"' to support modern ESM/CJS interoperability.\",\n  \"code\": \"import { type User, getUser } from './api';\\n\\ninterface User {\\n  id: string;\\n  name: string;\\n}\\n\\nexport async function processUser(id: string): Promise<string> {\\n  const user: User = await getUser(id);\\n  return `User: ${user.name}`;\\n}\\n// Note: Use 'import type' for type-only imports to optimize transpilation.\",\n  \"tests\": \"import { assert } from 'node:assert';\\nimport { processUser } from './index.js';\\n\\nasync function runTests() {\\n  const result = await processUser('123');\\n  assert.strictEqual(result, 'User: Test');\\n  console.log('Tests passed');\\n}\\nrunTests().catch(err => {\\n  console.error(err);\\n  process.exit(1);\\n});\",\n  \"review\": \"Check for: 1. Use of 'any' instead of 'unknown'. 2. Missing 'await' in async functions. 3. Incorrect module resolution (ensure .js extensions in imports for ESM). 4. Ensure 'tsconfig.json' has 'strict: true'. 5. Verify that 'package.json' defines 'type': 'module' if using ESM.\",\n  \"build\": \"package.json:\\n{\\n  \\\"name\\\": \\\"ts-project\\\",\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"engines\\\": { \\\"node\\\": \\\">=20.0.0\\\" },\\n  \\\"packageManager\\\": \\\"npm@10.8.2\\\",\\n  \\\"scripts\\\": {\\n    \\\"dev\\\": \\\"tsc --watch\\\",\\n    \\\"build\\\": \\\"tsc\\\",\\n    \\\"test\\\": \\\"node tests/run.js\\\",\\n    \\\"lint\\\": \\\"tsc --noEmit\\\"",
+      "tests": "[Node.js 26.15.1] import { test } from 'node:test';\nimport assert from 'node:assert/strict';\nimport { fetchData } from '../src/index.js';\n\ntest('database integration', async (t) => {\n  await t.test('returns correct user name', async () => {\n    const name = await fetchData();\n    assert.equal(name, 'NodeUser');\n  });\n});\n[Express 5.3.0] import request from 'supertest';\nimport { app } from '../src/app';\n\ndescribe('GET /user/:id', () => {\n  it('should return 200 and user data', async () => {\n    const res = await request(app).get('/user/123');\n    expect(res.status).toBe(200);\n    expect(res.body).toHaveProperty('id', '123');\n  });\n  it('should handle async errors automatically', async () => {\n    const res = await request(app).get('/user/error');\n    expect(res.status).toBe(500);\n  });\n});\n[supertest 7.3.2] const request = require('supertest');\nconst should = require('should');\nconst app = require('../app'); // Your Express app\n\ndescribe('GET /api/resource', () => {\n  it('should return 200 OK and JSON body', async () => {\n    const res = await request(app)\n      .get('/api/resource')\n      .expect('Content-Type', /json/)\n      .expect(200);\n    res.body.should.have.property('status', 'success');\n  });\n});\n[TypeScript 26.15.1] ```json\n{\n  \"spec\": \"Targeting TypeScript 5.x (Note: Version 26.15.1 does not exist in the official registry; current major is 5.x). Requirements: Strict type checking (noImplicitAny, strictNullChecks), ESNext module resolution, and NodeNext module settings. Use 'moduleResolution: \"nodenext\"' to support modern ESM/CJS interoperability.\",\n  \"code\": \"import { type User, getUser } from './api';\\n\\ninterface User {\\n  id: string;\\n  name: string;\\n}\\n\\nexport async function processUser(id: string): Promise<string> {\\n  const user: User = await getUser(id);\\n  return `User: ${user.name}`;\\n}\\n// Note: Use 'import type' for type-only imports to optimize transpilation.\",\n  \"tests\": \"import { assert } from 'node:assert';\\nimport { processUser } from './index.js';\\n\\nasync function runTests() {\\n  const result = await processUser('123');\\n  assert.strictEqual(result, 'User: Test');\\n  console.log('Tests passed');\\n}\\nrunTests().catch(err => {\\n  console.error(err);\\n  process.exit(1);\\n});\",\n  \"review\": \"Check for: 1. Use of 'any' instead of 'unknown'. 2. Missing 'await' in async functions. 3. Incorrect module resolution (ensure .js extensions in imports for ESM). 4. Ensure 'tsconfig.json' has 'strict: true'. 5. Verify that 'package.json' defines 'type': 'module' if using ESM.\",\n  \"build\": \"package.json:\\n{\\n  \\\"name\\\": \\\"ts-project\\\",\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"engines\\\": { \\\"node\\\": \\\">=20.0.0\\\" },\\n  \\\"packageManager\\\": \\\"npm@10.8.2\\\",\\n  \\\"scripts\\\": {\\n    \\\"dev\\\": \\\"tsc --watch\\\",\\n    \\\"build\\\": \\\"tsc\\\",\\n    \\\"test\\\": \\\"node tests/run.js\\\",\\n    \\\"lint\\\": \\\"tsc --noEmit\\\"",
+      "verify": "[Node.js 26.15.1] Check for 'node:' prefix on all built-in imports to prevent shadowing. Verify 'type': 'module' in package.json. Ensure 'engines' field strictly matches v26.15.1. Validate that 'node:sqlite' usage follows the new synchronous/asynchronous API patterns. Confirm no legacy CommonJS 'require' calls exist in the ESM tree.\n[Express 5.3.0] Checklist: 1. Verify path patterns (Express 5 uses path-to-regexp v8; check for breaking changes in regex/wildcards). 2. Ensure all async routes rely on Express 5's native Promise handling rather than manual try/catch/next(err) where possible. 3. Confirm no usage of deprecated methods (e.g., res.sendfile). 4. Validate middleware signature compatibility with TypeScript types.\n[supertest 7.3.2] Ensure the server instance passed to request() is not already listening on a port to avoid EADDRINUSE errors, or use an ephemeral port. Verify that 'superagent' version compatibility is maintained as supertest is a wrapper. Check that all assertions use the .expect() chain or async/await patterns for clean error handling in modern test runners like Mocha.\n[TypeScript 26.15.1] ```json\n{\n  \"spec\": \"Targeting TypeScript 5.x (Note: Version 26.15.1 does not exist in the official registry; current major is 5.x). Requirements: Strict type checking (noImplicitAny, strictNullChecks), ESNext module resolution, and NodeNext module settings. Use 'moduleResolution: \"nodenext\"' to support modern ESM/CJS interoperability.\",\n  \"code\": \"import { type User, getUser } from './api';\\n\\ninterface User {\\n  id: string;\\n  name: string;\\n}\\n\\nexport async function processUser(id: string): Promise<string> {\\n  const user: User = await getUser(id);\\n  return `User: ${user.name}`;\\n}\\n// Note: Use 'import type' for type-only imports to optimize transpilation.\",\n  \"tests\": \"import { assert } from 'node:assert';\\nimport { processUser } from './index.js';\\n\\nasync function runTests() {\\n  const result = await processUser('123');\\n  assert.strictEqual(result, 'User: Test');\\n  console.log('Tests passed');\\n}\\nrunTests().catch(err => {\\n  console.error(err);\\n  process.exit(1);\\n});\",\n  \"review\": \"Check for: 1. Use of 'any' instead of 'unknown'. 2. Missing 'await' in async functions. 3. Incorrect module resolution (ensure .js extensions in imports for ESM). 4. Ensure 'tsconfig.json' has 'strict: true'. 5. Verify that 'package.json' defines 'type': 'module' if using ESM.\",\n  \"build\": \"package.json:\\n{\\n  \\\"name\\\": \\\"ts-project\\\",\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"engines\\\": { \\\"node\\\": \\\">=20.0.0\\\" },\\n  \\\"packageManager\\\": \\\"npm@10.8.2\\\",\\n  \\\"scripts\\\": {\\n    \\\"dev\\\": \\\"tsc --watch\\\",\\n    \\\"build\\\": \\\"tsc\\\",\\n    \\\"test\\\": \\\"node tests/run.js\\\",\\n    \\\"lint\\\": \\\"tsc --noEmit\\\"",
+      "review": "[Node.js 26.15.1] Check for 'node:' prefix on all built-in imports to prevent shadowing. Verify 'type': 'module' in package.json. Ensure 'engines' field strictly matches v26.15.1. Validate that 'node:sqlite' usage follows the new synchronous/asynchronous API patterns. Confirm no legacy CommonJS 'require' calls exist in the ESM tree.\n[Express 5.3.0] Checklist: 1. Verify path patterns (Express 5 uses path-to-regexp v8; check for breaking changes in regex/wildcards). 2. Ensure all async routes rely on Express 5's native Promise handling rather than manual try/catch/next(err) where possible. 3. Confirm no usage of deprecated methods (e.g., res.sendfile). 4. Validate middleware signature compatibility with TypeScript types.\n[supertest 7.3.2] Ensure the server instance passed to request() is not already listening on a port to avoid EADDRINUSE errors, or use an ephemeral port. Verify that 'superagent' version compatibility is maintained as supertest is a wrapper. Check that all assertions use the .expect() chain or async/await patterns for clean error handling in modern test runners like Mocha.\n[TypeScript 26.15.1] ```json\n{\n  \"spec\": \"Targeting TypeScript 5.x (Note: Version 26.15.1 does not exist in the official registry; current major is 5.x). Requirements: Strict type checking (noImplicitAny, strictNullChecks), ESNext module resolution, and NodeNext module settings. Use 'moduleResolution: \"nodenext\"' to support modern ESM/CJS interoperability.\",\n  \"code\": \"import { type User, getUser } from './api';\\n\\ninterface User {\\n  id: string;\\n  name: string;\\n}\\n\\nexport async function processUser(id: string): Promise<string> {\\n  const user: User = await getUser(id);\\n  return `User: ${user.name}`;\\n}\\n// Note: Use 'import type' for type-only imports to optimize transpilation.\",\n  \"tests\": \"import { assert } from 'node:assert';\\nimport { processUser } from './index.js';\\n\\nasync function runTests() {\\n  const result = await processUser('123');\\n  assert.strictEqual(result, 'User: Test');\\n  console.log('Tests passed');\\n}\\nrunTests().catch(err => {\\n  console.error(err);\\n  process.exit(1);\\n});\",\n  \"review\": \"Check for: 1. Use of 'any' instead of 'unknown'. 2. Missing 'await' in async functions. 3. Incorrect module resolution (ensure .js extensions in imports for ESM). 4. Ensure 'tsconfig.json' has 'strict: true'. 5. Verify that 'package.json' defines 'type': 'module' if using ESM.\",\n  \"build\": \"package.json:\\n{\\n  \\\"name\\\": \\\"ts-project\\\",\\n  \\\"type\\\": \\\"module\\\",\\n  \\\"engines\\\": { \\\"node\\\": \\\">=20.0.0\\\" },\\n  \\\"packageManager\\\": \\\"npm@10.8.2\\\",\\n  \\\"scripts\\\": {\\n    \\\"dev\\\": \\\"tsc --watch\\\",\\n    \\\"build\\\": \\\"tsc\\\",\\n    \\\"test\\\": \\\"node tests/run.js\\\",\\n    \\\"lint\\\": \\\"tsc --noEmit\\\"",
+      "build": "[Node.js 26.15.1] {\n  \"name\": \"node26-project\",\n  \"type\": \"module\",\n  \"engines\": { \"node\": \"26.15.1\" },\n  \"packageManager\": \"npm@10.x.x\",\n  \"scripts\": {\n    \"dev\": \"node --watch src/index.js\",\n    \"build\": \"tsc\",\n    \"test\": \"node --test\",\n    \"lint\": \"eslint .\"\n  },\n  \"devDependencies\": {\n    \"typescript\": \"^5.0.0\",\n    \"@types/node\": \"26.15.1\"\n  }\n}\n[Express 5.3.0] package.json: {\n  \"name\": \"express-5-app\",\n  \"type\": \"module\",\n  \"engines\": { \"node\": \">=18.0.0\" },\n  \"packageManager\": \"npm@10.0.0\",\n  \"scripts\": {\n    \"dev\": \"tsx watch src/index.ts\",\n    \"build\": \"tsc\",\n    \"test\": \"vitest run\",\n    \"lint\": \"eslint .\"\n  },\n  \"dependencies\": {\n    \"express\": \"^5.0.0\"\n  },\n  \"devDependencies\": {\n    \"@types/express\": \"^5.0.0\",\n    \"typescript\": \"^5.0.0\",\n    \"tsx\": \"latest\",\n    \"vitest\": \"latest\",\n    \"supertest\": \"latest\"\n  }\n}\ntsconfig.json: { \"compilerOptions\": { \"target\": \"ESNext\", \"module\": \"NodeNext\", \"moduleResolution\": \"NodeNext\", \"strict\": true, \"outDir\": \"dist\" } }\n[supertest 7.3.2] package.json dependencies:\n\"supertest\": \"7.3.2\",\n\"superagent\": \"^10.4.1\",\n\"express\": \"^4.22.3\"\n\nBuild/Test Commands:\nnpm install\nnpm run lint\nnpm test\n\nTest Toolchain:\n- Runner: mocha ^10.2.0\n- Coverage: nyc ^15.1.0\n- Assertion: should ^13.2.3\n- Linter: eslint ^8.32.0\n[TypeScript 26.15.1] Generate a complete root `package.json` with `scripts` (`dev`, `build`, `test`, `lint`), `engines`, `packageManager` (for Corepack/`npm` reproducibility), and exact resolved dependencies.; Include strict `tsconfig.json` and typed framework config.; Ensure `npm install`, `npm run build`, and `npm run test` execute cleanly from the project root."
+    },
+    "subtask_executions": [
+      {
+        "id": "T1",
+        "title": "Project Initialization",
+        "complexity": "SIMPLE",
+        "depends_on": [],
+        "target_files": [
+          "package.json",
+          "tsconfig.json",
+          ".gitignore"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          ".gitignore",
+          "package.json",
+          "tsconfig.json"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T2",
+        "title": "Domain Types & Schemas",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T1"
+        ],
+        "target_files": [
+          "src/types/index.ts",
+          "src/schemas/index.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/schemas/index.ts",
+          "src/types/index.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T3",
+        "title": "Custom Error Classes",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T2"
+        ],
+        "target_files": [
+          "src/errors/AppError.ts",
+          "src/errors/index.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/errors/AppError.ts",
+          "src/errors/index.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T4",
+        "title": "Validation Middleware",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T3"
+        ],
+        "target_files": [
+          "src/middleware/validate.ts",
+          "req.body"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/middleware/validate.ts",
+          "tests/unit/validate.test.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T5",
+        "title": "Global Error Handler",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T4"
+        ],
+        "target_files": [
+          "src/middleware/errorHandler.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/middleware/errorHandler.ts",
+          "tests/unit/errorHandler.test.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T6",
+        "title": "In-Memory Repository",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T2"
+        ],
+        "target_files": [
+          "src/repositories/InMemoryRepository.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/repositories/InMemoryRepository.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T7",
+        "title": "Repository Unit Tests",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T6"
+        ],
+        "target_files": [
+          "tests/unit/repository.test.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "tests/unit/repository.test.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T8",
+        "title": "Project Controller",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T6",
+          "T3"
+        ],
+        "target_files": [
+          "src/controllers/ProjectController.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/controllers/ProjectController.ts",
+          "tests/unit/projectController.test.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T9",
+        "title": "Task Controller",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T6",
+          "T3"
+        ],
+        "target_files": [
+          "src/controllers/TaskController.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/controllers/TaskController.ts",
+          "tests/unit/taskController.test.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T10",
+        "title": "API Routing",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T8",
+          "T9",
+          "T4"
+        ],
+        "target_files": [
+          "src/routes/projectRoutes.ts",
+          "src/routes/taskRoutes.ts",
+          "src/routes/index.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/routes/index.ts",
+          "src/routes/projectRoutes.ts",
+          "src/routes/taskRoutes.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T11",
+        "title": "Application Setup",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T10",
+          "T5"
+        ],
+        "target_files": [
+          "src/app.ts",
+          "src/index.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "src/app.ts",
+          "src/index.ts"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T12",
+        "title": "API Integration Tests",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T11"
+        ],
+        "target_files": [
+          "tests/integration/api.test.ts"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "tests/integration/api.test.ts"
+        ],
+        "error": ""
+      }
+    ],
+    "qa_report": {
+      "passed": true,
+      "compiled": true,
+      "built": true,
+      "tests_passed": true,
+      "compile_command": "tsc --noEmit",
+      "build_command": "npm install --no-audit --no-fund --prefer-offline && tsc --noEmit",
+      "test_command": "npm test",
+      "exit_code": 0,
+      "tests_run": 127,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timed_out": false,
+      "duration_seconds": 4.085,
+      "summary": "All 127 test(s) passed (skipped=0)."
+    }
+  }
+]

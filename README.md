@@ -38,9 +38,11 @@ npm start
 
 ## MACA Artifacts
 
-Pipeline planning, specification, QA report, and progress artifacts are committed under [`.maca/build-a-typescript-expr-c7b6d0/`](.maca/build-a-typescript-expr-c7b6d0/):
+All pipeline planning, specification, QA report, telemetry, and session artifacts are committed under [`.maca/`](.maca/) (see [MACA_GENERATION.md](MACA_GENERATION.md) for full configuration & verification metadata):
 
-- [`plan.md`](.maca/build-a-typescript-expr-c7b6d0/plan.md)
-- [`spec.md`](.maca/build-a-typescript-expr-c7b6d0/spec.md)
-- [`test_report.md`](.maca/build-a-typescript-expr-c7b6d0/test_report.md)
-- [`progress.md`](.maca/build-a-typescript-expr-c7b6d0/progress.md)
+- [`.maca/build-a-typescript-expr-c7b6d0/plan.md`](.maca/build-a-typescript-expr-c7b6d0/plan.md)
+- [`.maca/build-a-typescript-expr-c7b6d0/spec.md`](.maca/build-a-typescript-expr-c7b6d0/spec.md)
+- [`.maca/build-a-typescript-expr-c7b6d0/test_report.md`](.maca/build-a-typescript-expr-c7b6d0/test_report.md)
+- [`.maca/build-a-typescript-expr-c7b6d0/progress.md`](.maca/build-a-typescript-expr-c7b6d0/progress.md)
+- [`.maca/build-a-typescript-expr-c7b6d0/task.json`](.maca/build-a-typescript-expr-c7b6d0/task.json) & [`research_trace.json`](.maca/build-a-typescript-expr-c7b6d0/research_trace.json)
+- [`.maca/tasks.json`](.maca/tasks.json), [`.maca/traces.db`](.maca/traces.db), [`.maca/adk_sessions.db`](.maca/adk_sessions.db)
