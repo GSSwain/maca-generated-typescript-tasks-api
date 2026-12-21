@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.env
+.maca/*.db
+.maca/.qa-sandbox/
+.maca/*/staging/
+.maca/tasks.json

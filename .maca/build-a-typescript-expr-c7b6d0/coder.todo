@@ -1,0 +1,17 @@
+# Todo Progress for task: build-a-typescript-expr-c7b6d0 (coder)
+
+- [x] T1: Project Initialization [SIMPLE] (depends: none)
+- [x] T2: Domain Types & Schemas [SIMPLE] (depends: T1)
+- [x] T3: Custom Error Classes [SIMPLE] (depends: T2)
+- [x] T4: Validation Middleware [SIMPLE] (depends: T3)
+- [x] T5: Global Error Handler [SIMPLE] (depends: T4)
+- [x] T6: In-Memory Repository [MEDIUM] (depends: T2)
+- [x] T7: Repository Unit Tests [SIMPLE] (depends: T6)
+- [x] T8: Project Controller [MEDIUM] (depends: T6, T3)
+- [x] T9: Task Controller [MEDIUM] (depends: T6, T3)
+- [x] T10: API Routing [SIMPLE] (depends: T8, T9, T4)
+- [x] T11: Application Setup [SIMPLE] (depends: T10, T5)
+- [x] T12: API Integration Tests [SIMPLE] (depends: T11)
+- [ ] Nudge requirement: You have not completed all the steps in the plan. Here is the feedback on what i
+- [ ] Nudge requirement: The QA Engineer ran compile, build, and automated tests (or reviewed testability
+- [ ] Nudge requirement: The Reviewer has audited your code and raised issues / corrections. Here is the 
